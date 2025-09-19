@@ -6,3 +6,13 @@ Answer: Git allows you to contribute to a project without comprising the entire 
 Q2: What field could data science be applied to? Give an Example.
 
 Answer: Almost any field could use data science. A specific example would be accounting, they have massive amounts of numbers and data relating to finances, taxes, etc, and data science allows them to use this data in a meaningful way. They can manipulate it and make accounting more efficient overall.
+
+
+Q3: What is the difference between Merging and Rebasing?
+
+Answer: Merge is about combining histories, preserving the original timelines of both branches.
+Rebase is about rewriting history to create a clean, linear sequence of commits, making it appear as if the feature branch was developed directly on top of the target branch.
+
+Q4: What are you looking forward to this semester?
+
+Answer: Learning and becoming closer to friends.
