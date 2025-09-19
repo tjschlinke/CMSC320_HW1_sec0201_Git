@@ -1,0 +1,8 @@
+Q1: Why might we consider using Git?
+
+Answer: Git allows you to contribute to a project without comprising the entire thing allowing for better collaboration and the ability to go to different versions when necessary.
+
+
+Q2: What field could data science be applied to? Give an Example.
+
+Answer: Almost any field could use data science. A specific example would be accounting, they have massive amounts of numbers and data relating to finances, taxes, etc, and data science allows them to use this data in a meaningful way. They can manipulate it and make accounting more efficient overall.
